@@ -1,0 +1,10 @@
+.DS_Store
+html-render
+*.exe
+*.test
+*.out
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
